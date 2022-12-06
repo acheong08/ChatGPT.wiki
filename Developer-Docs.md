@@ -12,6 +12,7 @@ config = {
 }
 
 chatbot = Chatbot(config, conversation_id=None)
+chatbot.refresh_session()
 ```
 
 ## Chatbot functions
