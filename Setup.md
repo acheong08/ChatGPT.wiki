@@ -14,7 +14,7 @@ Save this in `config.json` in current working directory
 <details>
 <summary>
 
-### Token Authentication 
+## Token Authentication 
 Functional but deprecated. Use only if email/password not available
 </summary>
 Go to https://chat.openai.com/chat and log in or sign up
