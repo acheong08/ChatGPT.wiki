@@ -12,7 +12,7 @@ config = {
 }
 
 chatbot = Chatbot(config, conversation_id=None)
-chatbot.refresh_session()
+chatbot.refresh_session() # You need to log in on the first run
 ```
 
 ## Chatbot functions
