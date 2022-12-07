@@ -1,10 +1,10 @@
 ```
- $ python3 -m revChatGPT
+ $ python3 -m revChatGPT --debug
 
-    ChatGPT - A command-line interface to OpenAI's ChatGPT (https://chat.openai.com/chat)
-    Repo: github.com/acheong08/ChatGPT
-    Use --text if error with streaming
-    
+        ChatGPT - A command-line interface to OpenAI's ChatGPT (https://chat.openai.com/chat)
+        Repo: github.com/acheong08/ChatGPT
+        Run with --debug to enable debugging
+        
 Type '!help' to show commands
 Press enter twice to submit your question.
 
