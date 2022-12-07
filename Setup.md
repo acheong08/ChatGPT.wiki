@@ -29,3 +29,16 @@ Go to https://chat.openai.com/chat and log in or sign up
 }
 ```
 Do not put email/password as that overrides tokens
+
+## Access Token Authentication
+Use this only if all else fails. Refreshing the session does not work here. You have to refresh manually.
+1. Log in to https://chat.openai.com/
+2. Go to https://chat.openai.com/api/auth/session 
+3. Copy the `accessToken`
+4. Replace the <accessToken> with the accessToken value using the below format
+```json
+{
+	"Authorization":"<accessToken>"
+}
+```
+5. Save to `config.json`
