@@ -12,7 +12,6 @@ config = {
 }
 
 chatbot = Chatbot(config, conversation_id=None)
-chatbot.refresh_session() # You need to log in on the first run
 ```
 
 ## Chatbot functions
@@ -28,6 +27,10 @@ chatbot.refresh_session() # You need to log in on the first run
     def refresh_session(self):
     def login(self, email, password):
 ```
-##  def get_chat_response(self, prompt, output="text")
+##  get_chat_response(self, prompt, output="text")
 Output options: `text`, `stream`
-return {'message':message, 'conversation_id':self.conversation_id, 'parent_id':self.parent_id}
+returns {'message':message, 'conversation_id':self.conversation_id, 'parent_id':self.parent_id}
+```py
+... # After the initial setup
+message = chatbot.get_chat_response("Hello world")['message']
+print(message)
