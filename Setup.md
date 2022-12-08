@@ -2,7 +2,12 @@
 ## Install
 `pip3 install revChatGPT --upgrade`
 
+<details>
+<summary>
+
 ## Email and password authentication
+</summary>
+
 ```json
 {
     "email": "<YOUR_EMAIL>",
@@ -11,8 +16,14 @@
 ```
 Save this in `config.json` in current working directory
 
+</details>
+
+<details>
+<summary>
+
 ## Token Authentication 
 Use if using third-party providers (Google / Microsoft Auth) or if email/password rate limited
+</summary>
 
 Go to https://chat.openai.com/chat and log in or sign up
 
@@ -30,8 +41,15 @@ Go to https://chat.openai.com/chat and log in or sign up
 ```
 Do not put email/password as that overrides tokens
 
+</details>
+
+<details>
+<summary>
+
 ## Access Token Authentication
 Use this only if all else fails. Refreshing the session does not work here. You have to refresh manually.
+</summary>
+
 1. Log in to https://chat.openai.com/
 2. Go to https://chat.openai.com/api/auth/session 
 3. Copy the `accessToken`
@@ -42,3 +60,5 @@ Use this only if all else fails. Refreshing the session does not work here. You 
 }
 ```
 5. Save to `config.json`
+
+</details>
