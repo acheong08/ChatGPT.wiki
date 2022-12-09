@@ -2,6 +2,8 @@
 ## Install
 `pip3 install revChatGPT --upgrade`
 
+Make the necessary changes in `config.json.example` and save as `config.json`
+
 <details>
 <summary>
 
