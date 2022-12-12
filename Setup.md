@@ -2,7 +2,7 @@
 
 ## Install
 
-###On desktop environments: `pip3 install revChatGPT==0.0.a42`
+### On desktop environments: `pip3 install revChatGPT==0.0.a42`
 You also need Google Chrome installed
 
 ### On servers: `pip3 install revChatGPT==0.0.38.8`
