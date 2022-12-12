@@ -2,35 +2,47 @@
 
 ## Install
 
-`pip3 install revChatGPT==0.0.a42`
+On desktop environments: `pip3 install revChatGPT==0.0.a42`
 
-Make the necessary changes in `config.json.example` and save as `config.json` in the current working directory, in `$XDG_CONFIG_HOME/revChatGPT/config.json`, or in `$HOME/revChatGPT/config.json`.
+On servers: `pip3 install revChatGPT==0.0.38.8`
 
-## Session Token Authentication
 
-Currently the only one functional
-
-Go to https://chat.openai.com/chat and log in or sign up
-
-1. Open console with `F12`
-2. Open `Application` tab > Cookies
-![image](https://user-images.githubusercontent.com/36258159/206955081-8a8e1ff9-d12c-456c-9a67-5c1a7438f76c.png)
-3. Copy the value for `__Secure-next-auth.session-token` and paste it into `config.json.example` under `session_token`. 
-4. Find your `cf_clearance` cookie and paste it under "cf_clearance" 
-5. Get your `user-agent` and paste it under "user_agent"
-![image](https://user-images.githubusercontent.com/36258159/206944853-3a99fb3b-1081-4a8a-87ea-ab6cadb5a1c4.png)
-
-(The IP address and user agent must be the same)
-
-6. Save the modified file as `config.json` in the current working directory, as `$XDG_CONFIG_HOME/revChatGPT/config.json`, or as `$HOME/revChatGPT/config.json`.
-
+## Basic configuration:
 ```json
 {
   "session_token": "<YOUR_TOKEN>",
-  "cf_clearance": "<CLOUDFLARE_TOKEN>",
-  "user_agent": "<USER_AGENT>",
+  #"cf_clearance": "<CLOUDFLARE_TOKEN>",
+  #"user_agent": "<USER_AGENT>",
   #"proxy": "<HTTP/HTTPS_PROXY>"
 }
 ```
 
-Do not put email/password as that overrides tokens
+## Getting the details
+**Note: Do not enter cf_clearance and user_agent on `0.0.a42`. It is for server only `0.0.38.8`**
+
+https://chat.openai.com/chat and getting the correct information: Press `F12`
+
+<details>
+<summary>
+Guide for getting `session_token`
+</summary>
+
+- Find the `__Secure-next-auth.session-token` cookie and copy the value into the config
+![image](https://user-images.githubusercontent.com/36258159/207075245-279d8c50-9169-459e-b2b2-9c81b3d05028.png)
+</details>
+
+<details>
+<summary>
+Guide for getting `cf_clearance`
+</summary>
+
+![image](https://user-images.githubusercontent.com/36258159/207074293-30f8dac2-be5c-4762-b296-0001799a518b.png)
+</details>
+
+<details>
+<summary>
+Guide for getting `user_agent`
+</summary>
+
+![image](https://user-images.githubusercontent.com/36258159/207074671-35ec2970-2bee-4bbb-a22a-7dc690ad1a41.png)
+</details>
