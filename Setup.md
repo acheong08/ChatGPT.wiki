@@ -20,6 +20,7 @@ Go to https://chat.openai.com/chat and log in or sign up
 3. Copy the value for `__Secure-next-auth.session-token` and paste it into `config.json.example` under `session_token`. 
 4. Find your `cf_clearance` cookie and paste it under "cf_clearance"
 5. Get your `user-agent` and paste it under "user_agent"
+![image](https://user-images.githubusercontent.com/36258159/206944853-3a99fb3b-1081-4a8a-87ea-ab6cadb5a1c4.png)
 6. Save the modified file as `config.json` in the current working directory, as `$XDG_CONFIG_HOME/revChatGPT/config.json`, or as `$HOME/revChatGPT/config.json`.
 
 ```json
