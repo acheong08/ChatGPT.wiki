@@ -2,10 +2,11 @@
 
 ## Install
 
-On desktop environments: `pip3 install revChatGPT==0.0.a42`
+###On desktop environments: `pip3 install revChatGPT==0.0.a42`
+You also need Google Chrome installed
 
-On servers: `pip3 install revChatGPT==0.0.38.8`
-
+### On servers: `pip3 install revChatGPT==0.0.38.8`
+The server and client must use the same IP address. Use your server as a self-hosted VPN if necessary.
 
 ## Basic configuration:
 ```json
