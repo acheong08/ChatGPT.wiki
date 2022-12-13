@@ -28,3 +28,13 @@ You can find the session token manually from your browser:
 You can use `Xvfb` to emulate a desktop environment. It should automatically get the `cf_clearance` given no captcha.
 
 Search it up if you don't know. Ask ChatGPT.
+
+
+# Config options
+```json
+{
+  "session_token": "<token>",
+  "proxy":"<proxy>",
+  "accept_language": "en-US,en"
+}
+```
