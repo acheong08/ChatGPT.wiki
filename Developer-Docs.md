@@ -13,3 +13,5 @@ chatbot = Chatbot({
 
 chatbot.get_chat_response(prompt, output="text") #output=stream uses async generator
 ```
+
+Example: https://github.com/acheong08/ChatGPT/blob/main/src/revChatGPT/__main__.py
