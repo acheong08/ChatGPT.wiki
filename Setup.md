@@ -76,3 +76,5 @@ xvfb-run -a python3 client.py
   "verbose": True | False
 }
 ```
+
+`"driver_exec_path": "/usr/local/bin/chromedriver"` might be necessary for MacOS
