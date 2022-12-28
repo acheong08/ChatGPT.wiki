@@ -6,31 +6,71 @@
 
 Make sure Chrome or Chromium is installed
 
+If you need to select a different version of chrome/chromium, use the `driver_exec_path` and `browser_exec_path` config options
+
 ## Authentication:
 
-You must define the session token in the config:
+You must define the session token or (email and password) for Microsoft Login in the config:
 
-You can find the session token manually from your browser:
+- ### Session Token Authentication:
 
-1. Go to `https://chat.openai.com/api/auth/session`
-2. Press `F12` to open console
-3. Go to `Application` > `Cookies`
-4. Copy the session token value in `__Secure-next-auth.session-token`
-5. Paste it into `config.json` in the current working directory
+  You can find the session token manually from your browser:
 
-```json
-{ "session_token": "<YOUR_TOKEN>" }
+  1. Go to `https://chat.openai.com/api/auth/session`
+  2. Press `F12` to open console
+  3. Go to `Application` > `Cookies`
+  4. Copy the session token value in `__Secure-next-auth.session-token`
+  5. Paste it into `config.json` in the current working directory
+
+  ```json
+  { "session_token": "<YOUR_TOKEN>" }
+  ```
+
+- ### Email/Password Login Authentication:
+
+  ```json
+  {
+    "email": "<EMAIL>",
+    "password": "<PASSWORD>",
+    "captcha": "<2CAPTCHA_API_KEY>"
+  }
+  ```
+
+  **Note: 2Captcha is required for Email/Password Login**
+
+- ### Microsoft Login Authentication:
+
+  ```json
+  {
+    "email": "<EMAIL>",
+    "password": "<PASSWORD>",
+    "isMicrosoftLogin": True
+  }
+  ```
+
+  **Note: `email` and `password` parameters will override `session_token`**
+
+## Server Config:
+
+You can use `Xvfb` to emulate a a display buffer.
+
+```
+xvfb-run -a python3 client.py
 ```
 
-You can use `Xvfb` to emulate a desktop environment. It should automatically get the `cf_clearance` given no captcha.
-
-Search it up if you don't know. Ask ChatGPT.
-
-# Config options
+# Config options (Optional)
 
 ```json
 {
   "session_token": "<token>",
-  "proxy": "<proxy>"
+  "email": "<EMAIL>",
+  "password": "<PASSWORD>",
+  "captcha": "<2CAPTCHA_API_KEY>",
+  "isMicrosoftLogin": True | False,
+  "proxy": "<proxy>",
+  "driver_exec_path": "./path/to/driver",
+  "browser_exec_path": "./path/to/browser",
+  "conversation": "<DEFAULT CONVERSATION UUID>",
+  "verbose": True | False
 }
 ```
