@@ -2,6 +2,8 @@
 
 `pip3 install --upgrade revChatGPT`
 
+(MacOS might need `brew install --cask chromedriver`. View [#380](https://github.com/acheong08/ChatGPT/issues/380))
+
 ## Dependencies
 
 Make sure Chrome or Chromium is installed
