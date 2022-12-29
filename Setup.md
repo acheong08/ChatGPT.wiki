@@ -49,6 +49,10 @@ You must define the session token or (email and password) for Microsoft Login in
     "isMicrosoftLogin": True
   }
   ```
+```
+True → Python dict
+true → JSON
+```
 
   **Note: `email` and `password` parameters will override `session_token`**
 
@@ -78,3 +82,7 @@ xvfb-run -a python3 client.py
 ```
 
 `"driver_exec_path": "/usr/local/bin/chromedriver"` might be necessary for MacOS
+```
+True → Python dict
+true → JSON
+```
